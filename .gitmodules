@@ -1,0 +1,6 @@
+[submodule "frontend"]
+	path = frontend
+	url = https://github.com/alexxvarela8/tigerauge-frontend.git
+[submodule "backend"]
+	path = backend
+	url = https://github.com/alexxvarela8/tigerauge-backend.git
